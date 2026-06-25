@@ -1,0 +1,55 @@
+{
+  "name": "shared-codex-skills",
+  "description": "按项目类型选择要启用的 Codex Skills。不要默认启用全部 Skill。",
+  "presets": {
+    "standard-development": {
+      "description": "标准前端开发：需求 -> 计划 -> 开发 -> 审核 -> Bug -> 文档",
+      "enabledSkills": [
+        "task-router",
+        "workflow-documents",
+        "requirement-analysis",
+        "execution-planning",
+        "development-implementation",
+        "review-verification",
+        "bug-tracking",
+        "documentation-sync",
+        "project-engineering-constraints",
+        "frontend-development",
+        "encoding-utf8"
+      ]
+    },
+    "ui-component-library": {
+      "description": "公共 UI 组件库开发",
+      "enabledSkills": [
+        "task-router",
+        "workflow-documents",
+        "requirement-analysis",
+        "execution-planning",
+        "development-implementation",
+        "review-verification",
+        "bug-tracking",
+        "documentation-sync",
+        "project-engineering-constraints",
+        "ui-component-library",
+        "encoding-utf8"
+      ]
+    },
+    "legacy-migration": {
+      "description": "旧系统迁移项目。只有明确有旧系统时使用。",
+      "enabledSkills": [
+        "task-router",
+        "workflow-documents",
+        "requirement-analysis",
+        "execution-planning",
+        "development-implementation",
+        "review-verification",
+        "bug-tracking",
+        "documentation-sync",
+        "project-engineering-constraints",
+        "frontend-development",
+        "legacy-migration",
+        "encoding-utf8"
+      ]
+    }
+  }
+}

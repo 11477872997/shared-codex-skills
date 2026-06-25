@@ -1,0 +1,3 @@
+display_name: 需求分析
+short_description: 澄清需求范围流程和验收标准。
+default_prompt: 使用需求分析流程澄清目标、范围、用户流程、数据来源、异常状态、验收标准和待确认问题。

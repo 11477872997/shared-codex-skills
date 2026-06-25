@@ -1,0 +1,3 @@
+display_name: 开发实现
+short_description: 按确认计划开发并运行验证。
+default_prompt: 按已确认计划修改代码，遵守工程边界和 Vue 拆分规则，运行验证并记录偏离计划的原因。

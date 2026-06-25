@@ -1,0 +1,3 @@
+display_name: 项目工程约束
+short_description: 架构边界和 Vue 文件组织规则。
+default_prompt: 使用项目工程约束检查架构落位、Vue 文件拆分、类型管理、中文注释和公共包边界。

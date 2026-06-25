@@ -1,0 +1,3 @@
+display_name: 旧系统迁移扩展
+short_description: 旧系统源码驱动迁移扩展。
+default_prompt: 仅在项目明确有旧系统迁移时使用，先读旧源码证据，再迁移页面、组件、接口、状态和交互。
